@@ -1,5 +1,3 @@
-Welcome to the script-plugin wiki!
-
 Principles of the Script-Plugin:
 * Bring DrRacket closer to Emacs---empower the DrRacket user.
 (Should all scripts be in one file like Emacs config?)
