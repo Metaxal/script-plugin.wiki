@@ -31,7 +31,7 @@ Questions  (noting not all are sensible and some conflict with each other)
   a. lets you define configuration and scripts in the one file 
      * new define construct `(define/script (identifier "label" args) (/additional parameters?/) ...)`
   b. ??
-* exporting script to GitHub?
+* exporting script to GitHub/Gist/Pasterack?
 * Should scripts have their own package-catalog?
 * .rktd as a `#lang` like `#lang info`?
 * importing scripts from scripts /package-catalog/
