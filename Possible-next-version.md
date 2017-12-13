@@ -34,4 +34,7 @@ Questions  (noting not all are sensible and some conflict with each other)
 * exporting script to GitHub?
 * Should scripts have their own package-catalog?
 * .rktd as a `#lang` like `#lang info`?
-* importing scripts from scripts-package-catalog
+* importing scripts from scripts /package-catalog/
+* should scripts _always_ appear in a menu as a menu item?
+* add a list of scripts and supplied identifiers 
+* warn if redefining an existing script identifier
