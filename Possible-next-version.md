@@ -10,7 +10,7 @@ List of ideas for the (maybe) next version of the script-plugin, so that it has 
 * Add the possibility for /temporary/ scripts, that are even more easy to write, and get rid of, like an additional panel to parse the current file (not sure yet for what purpose though, maybe ).
 * No rktd file? Maybe using submodules to have everything in the same page
 * Think harder about how to make sure user defined scripts are untouched when new version of the plugin are available, but allow for modifying bundled scripts easily, possibly reverting to their bundled version. Possibility: Import/copy bundled script, plus Revert to bundled script (delete local copy).
-
+ * can scripts load/remove other scripts?
 
 Questions  (noting not all are sensible and some conflict with each other)
 * Should all scripts be in one file like Emacs config?
