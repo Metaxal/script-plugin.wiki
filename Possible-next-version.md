@@ -47,5 +47,6 @@ Questions  (noting not all are sensible and some conflict with each other)
 * importing scripts from scripts /package-catalog/
 * should scripts _always_ appear in a menu as a menu item?
   * L: How else to access them?
+    * S: Keyboard, right-click (context menu), or a defined event (git commit if all test passed, plot data) 
 * add a list of scripts and supplied identifiers 
 * warn if redefining an existing script identifier
