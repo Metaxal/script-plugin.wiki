@@ -50,3 +50,11 @@ Questions  (noting not all are sensible and some conflict with each other)
     * S: Keyboard, right-click (context menu), or a defined event (git commit if all test passed, plot data) 
 * add a list of scripts and supplied identifiers 
 * warn if redefining an existing script identifier
+
+
+categories for scripts;
+
+default script - these come bundled, work out of the box, and you are unlikely to change e.g. colour
+script template - these come bundled with the intention that they are modified. e.g. 'author-...
+library script - script you might not include be default, but unlikely to be customised. e.g. ???
+library templates scripts - scripts that are intended to be customised e.g. 'tweet'
